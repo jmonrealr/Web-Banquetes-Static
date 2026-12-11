@@ -1,0 +1,68 @@
+/* VOICE everyday, cálido y familiar: la carta de un negocio de comida
+   IDEA una carta impresa: nombre, línea punteada, precio
+   PICTURE el logo (o la marca en texto) grande en la portada, como la tapa de la carta
+   COLOUR viene del tema de cada negocio (modelo Negocio.tema): fondo, portada, acento, contacto
+   TYPE título y texto también vienen del tema
+   LAYOUT portada + navegación fija; carta en dos columnas en laptop, una en celular; contacto con QR */
+:root{color-scheme:light;--bg:#fff;--card:#fff8f1;--line:#eee;--ink:#222;--soft:#666;--hero:#fff3e7;--heroInk:#222;--heroSoft:#555;--acento:#C9732A;--h2:#C9732A;--tag:#FFDCBA;--contact:#FFDCBA;--contactH2:#8a4d17;--foot:#fff3e7;--fontTitulo:serif;--pesoTitulo:400;--tamTitulo:48px;--fontTexto:system-ui,sans-serif;--wa:#1f8f4e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--fontTexto);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+.t{font-family:var(--fontTitulo);font-weight:var(--pesoTitulo)}
+.hero{background:var(--hero);color:var(--heroInk);padding-block:clamp(24px,4vw,48px);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(160px,280px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.mark{aspect-ratio:1;border-radius:50%;background:var(--bg);border:6px solid var(--acento);display:grid;place-items:center;text-align:center;padding:14%;color:var(--acento);font:var(--pesoTitulo) clamp(17px,2.2vw,24px)/1.1 var(--fontTitulo);font-stretch:125%;text-transform:uppercase}
+.hero h1{font:800 clamp(30px,4.6vw,48px)/1.08 var(--fontTexto);letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
+.sub{font-size:clamp(26px,3.6vw,38px);line-height:1.15;color:var(--acento);margin:0 0 16px}
+.sub.plain{font:600 18px/1.3 var(--fontTexto)}
+.lead{margin:0 0 22px;max-width:48ch;color:var(--heroSoft)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--wa);color:#fff;font-weight:800;text-decoration:none}
+.btn:hover{background:#18763f}
+.btn:focus-visible,.nav a:focus-visible,.fab:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+.btn svg{width:22px;height:22px;fill:currentColor;flex:none}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:0 max(5vw,16px)}
+.nav a{flex:none;display:flex;align-items:center;min-height:52px;padding:0 12px;text-decoration:none;font-weight:600;color:var(--soft)}
+.nav a:hover{color:var(--ink)}
+.gen{margin:0 0 28px;padding:12px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--soft)}
+.gen p{margin:0}
+.grp{font:var(--pesoTitulo) clamp(24px,3vw,30px)/1.1 var(--fontTitulo);font-stretch:125%;color:var(--ink);margin:12px 0 24px;padding-bottom:10px;border-bottom:2px solid var(--acento)}
+.sec{margin-bottom:clamp(32px,5vw,56px)}
+.sec h2{font:var(--pesoTitulo) clamp(30px,5vw,var(--tamTitulo))/1.05 var(--fontTitulo);font-stretch:125%;color:var(--h2);margin:0 0 4px}
+.note{color:var(--soft);margin:0 0 16px;max-width:62ch}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.item{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
+.nm{font-weight:600}
+.sz{font-weight:400;color:var(--soft);white-space:nowrap}
+.ds{display:block;font-weight:400;color:var(--soft);font-size:15px}
+.dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px);min-width:16px}
+.price{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.pack{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 10px}
+.pack h3{margin:0;font-size:18px;line-height:1.3}
+.pack .ds{margin-top:2px}
+.opt{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px dotted var(--line)}
+.opt:first-of-type{margin-top:10px}
+.opt span:first-child{white-space:nowrap}
+.tag{display:inline-block;margin:8px 0 6px;font-size:13px;font-weight:600;background:var(--tag);padding:2px 10px;border-radius:999px}
+.contact{background:var(--contact)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.contact h2{font:var(--pesoTitulo) clamp(30px,5vw,var(--tamTitulo))/1.05 var(--fontTitulo);font-stretch:125%;margin:0 0 8px;color:var(--contactH2)}
+.contact p{max-width:52ch}
+.qrbox{display:flex;gap:20px;align-items:center;background:var(--card);border-radius:16px;padding:18px}
+.qr{width:150px;height:150px;background:#fff;border-radius:8px;flex:none;padding:6px}
+.qr svg{width:100%;height:100%;display:block}
+.hours{list-style:none;padding:0;margin:18px 0 0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);max-width:360px}
+.hours span:last-child{white-space:nowrap;font-weight:600}
+footer{background:var(--foot);color:var(--heroSoft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:9;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.fab svg{width:32px;height:32px;fill:#fff}
+@media(prefers-reduced-motion:no-preference){.logo{animation:in .9s ease-out both}@keyframes in{from{opacity:0;transform:rotate(-12deg) scale(.92)}}}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.hero .logo{width:200px}.lead{margin-inline:auto}.qrbox{flex-direction:column;text-align:center}}
